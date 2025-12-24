@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>The Side Questers</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Verdana, Arial, sans-serif;
+      background-color: #d9e4f1;
+      color: #000000;
+    }
+
+    /* Page wrapper – very early 2000s */
+    .wrapper {
+      width: 760px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-left: 1px solid #999999;
+      border-right: 1px solid #999999;
+      min-height: 100vh;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+      padding: 25px 10px;
+      font-size: 36px;
+      color: #ffffff;
+      background: linear-gradient(#3366cc, #003399);
+      border-bottom: 3px solid #000066;
+    }
+
+    .description {
+      margin: 30px auto 20px auto;
+      width: 85%;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .phone {
+      margin: 15px 0 25px 0;
+      font-size: 18px;
+      font-weight: bold;
+      color: #003399;
+    }
+
+    .email-box {
+      width: 85%;
+      margin: 0 auto 40px auto;
+      padding: 15px;
+      background: #f4f7fb;
+      border: 1px solid #999999;
+    }
+
+    .email-box p {
+      margin-top: 0;
+      font-weight: bold;
+      color: #003399;
+    }
+
+    input, textarea {
+      font-family: Verdana, Arial, sans-serif;
+      font-size: 12px;
+      background: #ffffff;
+      color: #000000;
+      border: 1px solid #666666;
+      width: 90%;
+    }
+
+    textarea {
+      height: 80px;
+    }
+
+    input[type="submit"] {
+      width: auto;
+      margin-top: 10px;
+      padding: 4px 12px;
+      background: #e0e0e0;
+      border: 2px outset #ffffff;
+      font-size: 12px;
+      cursor: pointer;
+    }
+
+    .scroll-container {
+      width: 100%;
+      background: #003399;
+      color: #ffffff;
+      border-top: 2px solid #000066;
+      overflow: hidden;
+      white-space: nowrap;
+      font-size: 12px;
+    }
+
+    .scroll-text {
+      display: inline-block;
+      padding-left: 100%;
+      animation: scroll-left 18s linear infinite;
+    }
+
+    @keyframes scroll-left {
+      from { transform: translateX(0); }
+      to { transform: translateX(-100%); }
+    }
+
+    .footer {
+      margin: 20px 0;
+      font-size: 11px;
+      color: #666666;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="wrapper">
+
+    <h1>The Side Questers</h1>
+
+    <div class="description">
+      The Side Questers offer friendly assistance for everyday problems, questions,
+      and tasks. Whether you need guidance, support, or someone to help point you in
+      the right direction, we are here to help.
+    </div>
+
+    <div class="phone">
+      Phone: (555) 123-4567
+    </div>
+
+    <div class="email-box">
+      <p>Written Requests</p>
+      <form action="mailto:youremail@example.com" method="post" enctype="text/plain">
+        Your Email:<br>
+        <input type="email" required><br><br>
+        Message:<br>
+        <textarea></textarea><br><br>
+        <input type="submit" value="Send">
+      </form>
+    </div>
+
+    <div class="footer">
+      © 2002 The Side Questers. All rights reserved.
+    </div>
+
+  </div>
+
+  <div class="scroll-container">
+    <div class="scroll-text">
+      Welcome to The Side Questers • Phone and email available • Serving our community since 2002 •
+    </div>
+  </div>
+
+</body>
+</html>
